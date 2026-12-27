@@ -10,7 +10,7 @@ plugins {
     id("kotlin-kapt")
     id("dagger.hilt.android.plugin")
     alias(libs.plugins.ksp)
-    id("com.google.protobuf").version("0.9.5")
+    id("com.google.protobuf").version("0.10.1")
 }
 
 kotlin {
